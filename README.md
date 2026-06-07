@@ -1,16 +1,71 @@
-# React + Vite
+# ApexHelper 🎯
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ApexHelper is a powerful, custom-built Customer Relationship Management (CRM) application designed specifically for Regional Managers. It streamlines the tracking of high-potential appliance showrooms, manages onboarded brands (Hitachi, Haier, Lloyd), and acts as a central command center for sales and warranty metrics.
 
-Currently, two official plugins are available:
+## 🌟 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*   **Action Center Dashboard**: A real-time overview of your personal pipeline, displaying KPI cards for total stores, achieved warranties, and live conversion rates.
+*   **My Confidence Stores**: A dedicated pipeline allowing managers to manually curate and track stores they are personally confident will generate high business volume. Features inline, rapid-editing capabilities.
+*   **Store Management**: Detailed tracking of store owners, contacts, addresses, current funnel statuses, and available vs. onboarded brands.
+*   **AI Assistant Integration**: Features intelligent tooling and voice-note capabilities to assist in logging showroom visits and parsing insights directly into the CRM.
+*   **Data Export**: One-click functionality to export your filtered, essential pipeline data into clean CSV files for external reporting.
+*   **Modern UI**: Built with a sleek, dark-themed responsive interface using CSS Grid/Flexbox and Lucide icons.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend:**
+*   React (Vite)
+*   Lucide React (Icons)
+*   Vanilla CSS (Modern Dark UI)
 
-## Expanding the ESLint configuration
+**Backend:**
+*   Node.js & Express.js
+*   MongoDB (Mongoose ODM)
+*   RESTful API Architecture
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) and [MongoDB](https://www.mongodb.com/) installed on your machine.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/ydvanuragcreates/ApexHelper.git
+   cd ApexHelper
+   ```
+
+2. **Install Frontend Dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Install Backend Dependencies:**
+   ```bash
+   cd server
+   npm install
+   ```
+
+4. **Environment Setup:**
+   Create a `.env` file in the `server/` directory and add your MongoDB connection string and necessary API keys:
+   ```env
+   MONGO_URI=your_mongodb_connection_string
+   PORT=5000
+   ```
+
+### Running the Application Locally
+
+You will need to run both the frontend and backend servers simultaneously.
+
+**Start the Backend (from the `server/` directory):**
+```bash
+npm run dev
+```
+
+**Start the Frontend (from the root directory):**
+```bash
+npm run dev
+```
+
+The application will now be running on `http://localhost:5173`.
