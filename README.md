@@ -1,6 +1,6 @@
-# ApexHelper 🎯
+# ApexHelper - Field Sales & Store Intelligence Platform for Regional Managers 🎯
 
-ApexHelper is a powerful, custom-built Customer Relationship Management (CRM) application designed specifically for Regional Managers. It streamlines the tracking of high-potential appliance showrooms, manages onboarded brands (Hitachi, Haier, Lloyd), and acts as a central command center for sales and warranty metrics.
+ApexHelper is a field-sales execution and store intelligence platform built specifically for Regional Managers working in the consumer durables industry. It helps track showroom opportunities, manage store onboarding, monitor EW/AMC performance, plan visits, capture field insights, and prioritize high-potential stores from a single dashboard.
 
 ## 🌟 Key Features
 
